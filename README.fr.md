@@ -10,7 +10,7 @@
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/imageconverter?lang=fr)
 
-![Écran d'ImageConverter](images/imageconverter-en.webp)
+![Écran d'ImageConverter](images/imageconverter-en.png)
 
 ## Présentation
 
@@ -31,7 +31,9 @@ Les résultats sont toujours enregistrés comme **nouveaux fichiers**. ImageConv
 - **Reconnu même sans extension** — Le format est lu dans le contenu du fichier, pas dans son nom.
 - **Originaux protégés** — Si le nom est déjà pris, le fichier est enregistré sous `photo (1).jpg`.
 - **Menu du clic droit de l'Explorateur** — Sous Windows 10 et 11, y compris dans le menu par défaut de Windows 11.
-- **7 langues** — Coréen · anglais · japonais · chinois · russe · italien · français. Suit la langue d'affichage de Windows.
+- **Glisser pour convertir** — Pendant que vous faites glisser des fichiers dans l'Explorateur, appuyez sur `Alt` : un menu de formats apparaît autour du curseur, et les déposer dessus les convertit aussitôt.
+- **22 langues** — Suit la langue d'affichage de Windows, ou choisissez-en une vous‑même dans Config.
+- **Thème sombre** — Au choix : Système · Clair · Sombre.
 
 ## Téléchargement / Installation
 
@@ -40,13 +42,13 @@ Les résultats sont toujours enregistrés comme **nouveaux fichiers**. ImageConv
 | Installateur | [Télécharger](https://down.kilho.net/imageconverter?lang=fr) |
 | Portable (ZIP) | [Télécharger](https://down.kilho.net/imageconverter?lang=fr&nosetup) |
 
-Avec l'installateur, ImageConverter s'ouvre dès la fin de l'installation, et l'entrée du menu Démarrer ainsi que le menu du clic droit de l'Explorateur sont ajoutés. Pour la version portable, décompressez le ZIP et lancez `ImageConverter.exe` — gardez le dossier `vendor` à côté de l'exécutable. **Le menu du clic droit de l'Explorateur est fourni avec l'installateur.**
+Avec l'installateur, ImageConverter s'ouvre dès la fin de l'installation, et l'entrée du menu Démarrer ainsi que le menu du clic droit de l'Explorateur sont ajoutés ; au démarrage de Windows, une icône est aussi placée dans la zone de notification pour que le glisser pour convertir soit prêt. Pour la version portable, décompressez le ZIP et lancez `ImageConverter.exe` — gardez le dossier `vendor` à côté de l'exécutable. **Le menu du clic droit de l'Explorateur et le glisser pour convertir sont fournis avec l'installateur.**
 
 ## Utilisation
 
 ### Premiers pas
 
-1. Lancez ImageConverter. **Accueil** affiche une liste de fichiers vide.
+1. Lancez ImageConverter. Une liste de fichiers vide s'affiche.
 2. Glissez dans la liste les images ou dossiers à convertir. Seuls les fichiers dont le format est reconnu sont ajoutés ; la colonne **Type** indique le format d'origine et **Statut** affiche `Prêt`.
 3. Dans la case de taille en bas à gauche, choisissez **Original**, **Largeur** ou **Hauteur**. Avec Largeur ou Hauteur, une case de taille (px) apparaît à côté.
 4. Vérifiez le format de sortie. Le bouton en bas à droite l'indique, par exemple **Convertir en JPG**. Pour le changer, faites un **clic droit** sur le bouton et choisissez JPG · PNG · GIF · WEBP · TIFF.
@@ -55,23 +57,29 @@ Avec l'installateur, ImageConverter s'ouvre dès la fin de l'installation, et l'
 
 ### Organisation de l'écran
 
-**Accueil**
+**Fenêtre principale**
 
 | Élément | Rôle |
 |---|---|
 | Liste des fichiers | **Nom du fichier** · **Type** (format d'origine détecté) · **Statut** (`Prêt` / `Convertir` / `Succès` / `Échec`) |
 | Clic droit sur la liste | **Supprimer** · **Tout supprimer** |
 | Choix de la taille | **Original** · **Largeur** · **Hauteur** |
-| Case de taille | Choisissez une taille courante dans la liste ou tapez un nombre (visible seulement avec Largeur ou Hauteur) |
+| Case de taille | Tapez un nombre ou choisissez une taille courante avec le bouton `▾` (visible seulement avec Largeur ou Hauteur) |
 | Bouton **Convertir en JPG** | Cliquez pour démarrer. Clic droit pour choisir le format de sortie |
+| Bouton engrenage | À droite de la barre de titre (à gauche de Réduire). Ouvre la fenêtre **Config** |
 
-**Config**
+**Config → Général**
 
 | Élément | Rôle |
 |---|---|
-| **Chemin de sortie** | **Dossier de Fichier Original** ou un dossier choisi (par défaut `Bureau\ImageConverter`). Changez‑le avec le bouton `…` |
-| **Format** | JPG · PNG · GIF · WEBP · TIFF (le même réglage que le menu du clic droit du bouton) |
-| **Qualité** | 40 à 100, 75 par défaut. S'applique aux formats avec perte (JPG · WEBP) |
+| **Chemin de sortie** | **Dossier de Fichier Original** ou un dossier choisi (par défaut `Bureau\ImageConverter`). Choisissez **Sélectionner un dossier…** pour le changer |
+| **Format** | JPG · PNG · GIF · WEBP · TIFF (le même réglage que le menu du clic droit du bouton). Avec JPG · WEBP, une case de qualité (40 à 100, 75 par défaut) apparaît à côté ; la qualité est mémorisée pour chaque format |
+| **Thème** | **Système** · **Clair** · **Sombre** |
+| **Langue** | **Système** (langue d'affichage de Windows) ou l'une des 22 langues |
+| **Maintenir et glisser** | Commencer à glisser en maintenant cette touche ouvre le menu du glisser pour convertir — **Désactivé** (par défaut) · Ctrl · Shift · Alt |
+| **Appuyer en glissant** | Appuyer sur cette touche pendant le glissement ouvre le menu du glisser pour convertir — Alt par défaut |
+
+Les changements sont enregistrés aussitôt ; appuyez sur `Esc` pour fermer la fenêtre. **À propos** affiche la version, l'auteur, le site web et la licence.
 
 ### Que faire quand…
 
@@ -85,7 +93,7 @@ Choisissez **Largeur** dans la case de taille et sélectionnez la largeur voulue
 Choisissez **Hauteur** : tous les résultats ont la même hauteur et chaque largeur suit ses propres proportions. Pratique pour aligner sur une ligne un mélange de photos en paysage et en portrait.
 
 **Alléger des fichiers pour les envoyer par e‑mail ou messagerie**
-Avec **JPG**, MozJPEG enregistre la même qualité dans un fichier plus petit. Pour aller plus loin, baissez **Config → Qualité** vers 60 et réduisez aussi la taille avec **Largeur**. L'enregistrement en **WEBP** donne généralement un fichier plus petit que le JPG.
+Avec **JPG**, MozJPEG enregistre la même qualité dans un fichier plus petit. Pour aller plus loin, baissez la case de qualité à côté de **Config → Format** vers 60 et réduisez aussi la taille avec **Largeur**. L'enregistrement en **WEBP** donne généralement un fichier plus petit que le JPG.
 
 **Conserver un fond transparent**
 Les PNG, SVG et autres images avec transparence la conservent lorsqu'elles sont enregistrées en **PNG** ou **WEBP**. Le JPG ne peut pas contenir de transparence : choisissez PNG ou WEBP pour les logos et les icônes.
@@ -100,7 +108,7 @@ Ajoutez un PDF et convertissez : chaque page est enregistrée dans un fichier nu
 Quand le format de sortie est **GIF** ou **WEBP**, toutes les images de l'animation sont conservées. Convertir un GIF animé en WEBP garde le mouvement et réduit la taille. En JPG · PNG · TIFF, seule la première image est enregistrée.
 
 **Enregistrer en WEBP sans aucune perte de qualité**
-Montez **Qualité** à **100** et le WEBP est enregistré sans perte. Utile pour garder une copie identique au pixel près, plus petite qu'un PNG.
+Réglez **Config → Format** sur **WEBP** et montez la case de qualité à côté à **100** : il est enregistré sans perte. Utile pour garder une copie identique au pixel près, plus petite qu'un PNG.
 
 **Convertir toutes les images d'un dossier**
 Glissez un dossier entier : tous ses sous‑dossiers sont parcourus et seules les images sont ajoutées. Les autres fichiers, comme les documents ou les vidéos, sont écartés automatiquement, et un même fichier n'est jamais ajouté deux fois.
@@ -109,7 +117,7 @@ Glissez un dossier entier : tous ses sous‑dossiers sont parcourus et seules le
 ImageConverter lit le format dans le **contenu du fichier**, pas dans son nom. Les fichiers sans extension, ou un `.jpg` qui est en réalité un PNG, sont correctement reconnus, et le résultat reçoit la bonne extension.
 
 **Regrouper les résultats dans un seul dossier**
-Dans **Config → Chemin de sortie**, choisissez l'option de dossier du bas : tous les résultats y sont placés. Par défaut, c'est `Bureau\ImageConverter`, créé lors de la conversion s'il n'existe pas encore. Choisissez un autre dossier avec le bouton `…`. Pour garder les résultats à côté des originaux, choisissez **Dossier de Fichier Original**.
+Dans **Config → Chemin de sortie**, choisissez l'option de dossier choisi : tous les résultats y sont placés. Par défaut, c'est `Bureau\ImageConverter`, créé lors de la conversion s'il n'existe pas encore. Choisissez **Sélectionner un dossier…** pour en prendre un autre. Pour garder les résultats à côté des originaux, choisissez **Dossier de Fichier Original**.
 
 **Un fichier du même nom existe déjà**
 Rien n'est écrasé. Si `photo.jpg` existe, le résultat est enregistré sous `photo (1).jpg`, `photo (2).jpg`, etc. Même en réduisant un JPG en JPG, l'original reste intact.
@@ -119,6 +127,22 @@ Sélectionnez une ou plusieurs images dans l'Explorateur, clic droit → **Conve
 - Les résultats sont enregistrés dans le **même dossier que les originaux**, et la fenêtre se ferme d'elle‑même une fois terminé.
 - Faites un clic droit sur d'autres fichiers et convertissez à nouveau : chacun ouvre sa propre fenêtre, ils peuvent donc tourner en même temps.
 - Le menu apparaît quand vous sélectionnez des fichiers JPG · PNG · GIF · BMP · WEBP · TIFF · HEIC · AVIF · PSD · PDF · SVG · TGA.
+
+**Convertir en faisant glisser, sans ouvrir la fenêtre**
+Pendant que vous faites glisser des images ou des dossiers dans l'Explorateur, appuyez une fois sur `Alt` : un menu rond à cinq cases — JPG · PNG · GIF · WEBP · TIFF — apparaît autour du curseur. Relâchez le bouton de la souris sur la case voulue et la conversion démarre aussitôt.
+- Les résultats sont enregistrés dans le **même dossier que les originaux**, avec la taille et la qualité enregistrées dans ImageConverter.
+- Le menu se réduit en anneau de progression pendant le travail et laisse un ✓ à la fin.
+- Déposer au centre du menu ne fait rien. Pendant une conversion, cliquez sur l'anneau ou appuyez sur `Esc` pour l'arrêter.
+- Les touches se changent dans **Config**. **Appuyer en glissant** (Alt par défaut) est la touche pressée en cours de glissement ; **Maintenir et glisser** (**Désactivé** par défaut) est celle que l'on maintient avant de commencer à glisser. Chacune peut être Ctrl · Shift · Alt, ou **Désactivé**.
+
+**L'ouvrir vite depuis la zone de notification**
+La version installée place une icône ImageConverter dans la zone de notification au démarrage de Windows. Cliquez dessus pour ouvrir ImageConverter, ou pour ramener sa fenêtre au premier plan s'il est déjà ouvert. Clic droit sur l'icône puis **Quitter** pour la fermer ; le glisser pour convertir est alors en pause jusqu'à son retour.
+
+**Utiliser un écran sombre**
+Choisissez **Sombre** dans **Config → Thème**. Avec **Système**, il suit le réglage clair · sombre de Windows.
+
+**Afficher l'écran dans une autre langue**
+Choisissez une langue dans **Config → Langue** et l'écran passe aussitôt à cette langue. Avec **Système**, il suit la langue d'affichage de Windows.
 
 **Produire les mêmes photos dans plusieurs formats**
 La liste reste après la conversion. Faites un clic droit sur le bouton, changez de format et cliquez à nouveau pour obtenir les mêmes fichiers dans un autre format.
@@ -131,15 +155,18 @@ Fermez la fenêtre : la question **Arrêter la conversion et quitter ?** s'affic
 
 ## Configuration
 
-Les changements faits dans **Config** et le choix de taille sur l'Accueil sont mémorisés automatiquement pour la fois suivante.
+Les changements faits dans **Config** et le choix de taille dans la fenêtre principale sont mémorisés automatiquement pour la fois suivante.
 
 | Élément | Valeur par défaut |
 |---|---|
 | Format | JPG |
 | Taille | Original (Largeur 640 / Hauteur 540) |
-| Qualité | 75 |
+| Qualité | 75 (JPG · WEBP chacun) |
 | Chemin de sortie | Dossier de Fichier Original (dossier choisi par défaut : `Bureau\ImageConverter`) |
-| Langue | Langue d'affichage de Windows (anglais si elle n'est pas prise en charge) |
+| Thème | Système |
+| Langue | Système — langue d'affichage de Windows (anglais si elle n'est pas prise en charge) |
+| Maintenir et glisser | Désactivé |
+| Appuyer en glissant | Alt |
 
 ## Configuration requise
 
@@ -149,7 +176,7 @@ Les changements faits dans **Config** et le choix de taille sur l'Accueil sont m
 
 ## Mises à jour
 
-ImageConverter ne se met **pas** à jour tout seul. Au lancement, il vérifie si une nouvelle version existe et affiche un avis ; en cliquant sur **Oui**, la page de téléchargement s'ouvre et le programme se ferme. Les nouvelles versions sont publiées manuellement après vérification interne et annoncées sur la [page ImageConverter](https://kilho.net/imageconverter). Consultez l'[avis sur la politique de mise à jour](https://en.kilho.net/archives/notice/2940).
+ImageConverter ne se met **pas** à jour tout seul. Au lancement (et, pour la version installée, au démarrage de Windows), il vérifie si une nouvelle version existe et affiche un avis ; en cliquant sur **Oui**, la page de téléchargement s'ouvre et le programme se ferme. Les nouvelles versions sont publiées manuellement après vérification interne et annoncées sur la [page ImageConverter](https://kilho.net/imageconverter). Consultez l'[avis sur la politique de mise à jour](https://en.kilho.net/archives/notice/2940).
 
 ## Licence
 

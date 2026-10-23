@@ -10,7 +10,7 @@ English · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日�
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/imageconverter?lang=en)
 
-![ImageConverter screen](images/imageconverter-en.webp)
+![ImageConverter screen](images/imageconverter-en.png)
 
 ## Overview
 
@@ -31,7 +31,9 @@ Results are always saved as **new files**. ImageConverter never overwrites your 
 - **Recognized without an extension** — The format is read from the file's content, not its name.
 - **Originals protected** — If the name is taken, it saves as `photo (1).jpg` instead.
 - **Explorer right-click menu** — On Windows 10 and 11, including the Windows 11 default menu.
-- **7 languages** — Korean · English · Japanese · Chinese · Russian · Italian · French. Follows your Windows display language.
+- **Drag to convert** — While dragging files in File Explorer, press `Alt`: a format menu appears around the cursor, and dropping on it converts right away.
+- **22 languages** — Follows your Windows display language, or pick one yourself in Config.
+- **Dark theme** — Choose System · Light · Dark.
 
 ## Download / Installation
 
@@ -40,13 +42,13 @@ Results are always saved as **new files**. ImageConverter never overwrites your 
 | Installer | [Download](https://down.kilho.net/imageconverter?lang=en) |
 | Portable (ZIP) | [Download](https://down.kilho.net/imageconverter?lang=en&nosetup) |
 
-The installer opens ImageConverter as soon as it finishes and registers the Start menu entry and the Explorer right-click menu. For the portable version, unzip it and run `ImageConverter.exe` — keep the `vendor` folder next to the executable. **The Explorer right-click menu comes with the installer.**
+The installer opens ImageConverter as soon as it finishes and registers the Start menu entry and the Explorer right-click menu; it also puts an icon in the notification area when Windows starts, so drag to convert is ready. For the portable version, unzip it and run `ImageConverter.exe` — keep the `vendor` folder next to the executable. **The Explorer right-click menu and drag to convert come with the installer.**
 
 ## Usage
 
 ### Getting started
 
-1. Start ImageConverter. **Home** shows an empty file list.
+1. Start ImageConverter. An empty file list appears.
 2. Drag the image files or folders you want to convert into the list. Only files whose format is recognized are added; the **Type** column shows the source format and **Status** shows `Ready`.
 3. In the size box at the bottom left, choose **Original**, **Width** or **Height**. Choosing Width or Height shows a size (px) box next to it.
 4. Check the output format. The button at the bottom right shows it, e.g. **Convert to JPG**. To change it, **right-click** the button and pick JPG · PNG · GIF · WEBP · TIFF.
@@ -55,23 +57,29 @@ The installer opens ImageConverter as soon as it finishes and registers the Star
 
 ### Screen layout
 
-**Home**
+**Main window**
 
 | Element | What it does |
 |---|---|
 | File list | **FileName** · **Type** (detected source format) · **Status** (`Ready` / `Convert` / `Success` / `Fail`) |
 | Right-click on the list | **Delete** · **Delete All** |
 | Size choice | **Original** · **Width** · **Height** |
-| Size box | Pick a common size from the list or type a number (shown only for Width or Height) |
+| Size box | Type a number, or pick a common size with the `▾` button (shown only for Width or Height) |
 | **Convert to JPG** button | Click to start. Right-click to choose the output format |
+| Gear button | On the right of the title bar (left of Minimize). Opens the **Config** window |
 
-**Config**
+**Config → General**
 
 | Element | What it does |
 |---|---|
-| **Output Path** | **Original File Folder** or a chosen folder (default `Desktop\ImageConverter`). Change it with the `…` button |
-| **Format** | JPG · PNG · GIF · WEBP · TIFF (the same setting as the button's right-click menu) |
-| **Quality** | 40–100, default 75. Applies to lossy formats (JPG · WEBP) |
+| **Output Path** | **Original File Folder** or a chosen folder (default `Desktop\ImageConverter`). Choose **Select Folder…** to change it |
+| **Format** | JPG · PNG · GIF · WEBP · TIFF (the same setting as the button's right-click menu). With JPG · WEBP a quality box (40–100, default 75) appears next to it; quality is remembered per format |
+| **Theme** | **System** · **Light** · **Dark** |
+| **Language** | **System** (Windows display language) or one of 22 languages |
+| **Hold and drag** | Start a drag while holding this key to open the drag-to-convert menu — **Off** (default) · Ctrl · Shift · Alt |
+| **Press while dragging** | Press this key during a drag to open the drag-to-convert menu — default Alt |
+
+Changes are saved right away; press `Esc` to close the window. **About** shows the version, author, website and license.
 
 ### When you want to…
 
@@ -85,7 +93,7 @@ Choose **Width** in the size box and pick the width you want, such as `1280`. Th
 Choose **Height**: all results share the same height and each width follows its own proportions. Handy for lining up a mix of landscape and portrait shots in one row.
 
 **Shrink files to send by email or messenger**
-With **JPG**, MozJPEG stores the same quality in a smaller file. To go further, lower **Config → Quality** to around 60 and reduce the size with **Width** as well. Saving as **WEBP** usually comes out smaller than JPG.
+With **JPG**, MozJPEG stores the same quality in a smaller file. To go further, lower the quality box next to **Config → Format** to around 60 and reduce the size with **Width** as well. Saving as **WEBP** usually comes out smaller than JPG.
 
 **Keep a transparent background**
 PNG, SVG and other images with transparency keep it when saved as **PNG** or **WEBP**. JPG can't hold transparency, so choose PNG or WEBP for logos and icons.
@@ -100,7 +108,7 @@ Add a PDF and convert: each page is saved as a numbered file — `document-001.j
 When the output format is **GIF** or **WEBP**, every frame of an animation is carried over. Converting an animated GIF to WEBP keeps the motion and cuts the size. Saving as JPG · PNG · TIFF stores the first frame.
 
 **Save WEBP without any quality loss**
-Raise **Quality** to **100** and WEBP is saved losslessly. Use it to keep an exact pixel-for-pixel copy that's smaller than PNG.
+Set **Config → Format** to **WEBP** and raise the quality box next to it to **100**, and it is saved losslessly. Use it to keep an exact pixel-for-pixel copy that's smaller than PNG.
 
 **Convert all the images in a folder**
 Drag a whole folder in: it scans every subfolder and adds only the image files. Other files such as documents or videos are left out automatically, and the same file is never added twice.
@@ -109,7 +117,7 @@ Drag a whole folder in: it scans every subfolder and adds only the image files. 
 ImageConverter reads the format from the **file's content**, not its name. Files with no extension, or a `.jpg` that is really a PNG, are recognized correctly, and the result gets the proper extension.
 
 **Collect the results in one folder**
-In **Config → Output Path**, choose the lower folder option and every result goes there. The default is `Desktop\ImageConverter`, and it's created when you convert if it doesn't exist yet. Pick another folder with the `…` button. To keep results next to the originals, choose **Original File Folder**.
+In **Config → Output Path**, choose the folder option and every result goes there. The default is `Desktop\ImageConverter`, and it's created when you convert if it doesn't exist yet. Choose **Select Folder…** to use another folder. To keep results next to the originals, choose **Original File Folder**.
 
 **A file with the same name already exists**
 Nothing is overwritten. If `photo.jpg` exists, the result is saved as `photo (1).jpg`, `photo (2).jpg` and so on. Even shrinking a JPG into JPG leaves the original untouched.
@@ -119,6 +127,22 @@ Select one or more images in File Explorer, right-click → **ImageConverter** �
 - Results are saved in the **same folder as the originals**, and the window closes by itself when it's done.
 - Right-click other files and convert again: each opens its own window, so they can run at the same time.
 - The menu appears when you select JPG · PNG · GIF · BMP · WEBP · TIFF · HEIC · AVIF · PSD · PDF · SVG · TGA files.
+
+**Convert by dragging, without opening the window**
+While dragging image files or folders in File Explorer, press `Alt` once: a round menu with five slots — JPG · PNG · GIF · WEBP · TIFF — appears around the cursor. Release the mouse button over the slot you want and the conversion starts at once.
+- Results are saved in the **same folder as the originals**, using the size and quality saved in ImageConverter.
+- The menu shrinks into a progress ring while it works and leaves a ✓ when it's done.
+- Dropping in the center of the menu does nothing. During a conversion, click the ring or press `Esc` to stop.
+- Change the keys in **Config**. **Press while dragging** (default Alt) is the key you press mid-drag; **Hold and drag** (default **Off**) is the key you hold before you start dragging. Each can be Ctrl · Shift · Alt, or **Off**.
+
+**Open it quickly from the notification area**
+The installed version puts an ImageConverter icon in the notification area when Windows starts. Click it to open ImageConverter, or to bring its window to the front if it's already open. Right-click the icon and choose **Exit** to close it; drag to convert pauses until it's back.
+
+**Use a dark screen**
+Choose **Dark** in **Config → Theme**. With **System**, it follows the Windows light · dark setting.
+
+**See the screen in another language**
+Pick a language in **Config → Language** and the screen switches to it right away. With **System**, it follows your Windows display language.
 
 **Make the same photos in several formats**
 The list stays after converting. Right-click the button, switch the format and click again to produce the same files in another format.
@@ -131,15 +155,18 @@ Close the window and it asks **Stop converting and quit?** Click **Yes** and it 
 
 ## Configuration
 
-Changes made in **Config**, and the size choice on Home, are remembered automatically for next time.
+Changes made in **Config**, and the size choice in the main window, are remembered automatically for next time.
 
 | Item | Default |
 |---|---|
 | Format | JPG |
 | Size | Original (Width 640 / Height 540) |
-| Quality | 75 |
+| Quality | 75 (JPG · WEBP each) |
 | Output Path | Original File Folder (chosen-folder default: `Desktop\ImageConverter`) |
-| Language | Windows display language (English if not supported) |
+| Theme | System |
+| Language | System — Windows display language (English if not supported) |
+| Hold and drag | Off |
+| Press while dragging | Alt |
 
 ## Requirements
 
@@ -149,7 +176,7 @@ Changes made in **Config**, and the size choice on Home, are remembered automati
 
 ## Updates
 
-ImageConverter does **not** update itself. At startup it checks for a new version and shows a notice; clicking **Yes** opens the download page and closes the program. New versions are released manually after internal verification and announced on the [ImageConverter page](https://kilho.net/imageconverter). See the [update policy notice](https://en.kilho.net/archives/notice/2940).
+ImageConverter does **not** update itself. At startup (and, for the installed version, when Windows starts) it checks for a new version and shows a notice; clicking **Yes** opens the download page and closes the program. New versions are released manually after internal verification and announced on the [ImageConverter page](https://kilho.net/imageconverter). See the [update policy notice](https://en.kilho.net/archives/notice/2940).
 
 ## License
 
